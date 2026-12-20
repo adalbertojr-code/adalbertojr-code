@@ -1,16 +1,54 @@
-## Hi there 👋
+# Olá, eu sou Adalberto Júnior 👋
 
-<!--
-**adalbertojr-code/adalbertojr-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou desenvolvedor em transição para a área de tecnologia, com foco em desenvolvimento web. Construo projetos práticos para aplicar o que estudo, resolver problemas reais e evoluir como profissional.
 
-Here are some ideas to get you started:
+📍 Bombinhas, Santa Catarina, Brasil
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias e conhecimentos
+
+- **JavaScript**
+- **HTML**
+- **CSS**
+- **Firebase**, incluindo Authentication e Realtime Database
+- **Consumo de APIs REST**
+- **Git e GitHub**, incluindo publicação com GitHub Pages
+
+## Projetos em destaque
+
+### Conversor de Moedas
+
+Conversor de moedas e criptomoedas com cotações ao vivo, gráfico de histórico e alertas de preço, desenvolvido com HTML, CSS e JavaScript.
+
+- **Demonstração:** [adalbertojr-code.github.io/conversor-de-moedas](https://adalbertojr-code.github.io/conversor-de-moedas/)
+- **Código:** [github.com/adalbertojr-code/conversor-de-moedas](https://github.com/adalbertojr-code/conversor-de-moedas)
+
+### Casamento Kenji & Duda
+
+Site de casamento com confirmação de presença, lista de presentes e integração com Firebase, publicado em domínio próprio.
+
+- **Demonstração:** [kenjieduda.com.br](https://kenjieduda.com.br)
+- **Código:** [github.com/adalbertojr-code/casamento-kenji-duda](https://github.com/adalbertojr-code/casamento-kenji-duda)
+
+### Forno & Brasa
+
+Site de pizzaria e hamburgueria com cardápio digital e pedidos pelo WhatsApp.
+
+- **Demonstração:** [adalbertojr-code.github.io/forno-e-brasa](https://adalbertojr-code.github.io/forno-e-brasa/)
+- **Código:** [github.com/adalbertojr-code/forno-e-brasa](https://github.com/adalbertojr-code/forno-e-brasa)
+
+### Ótica Rissas
+
+Catálogo comercial com busca de produtos, carrinho e finalização do pedido pelo WhatsApp, desenvolvido com HTML, CSS e JavaScript.
+
+- **Demonstração:** [adalbertojr-code.github.io/otica-rissas](https://adalbertojr-code.github.io/otica-rissas/)
+- **Código:** [github.com/adalbertojr-code/otica-rissas](https://github.com/adalbertojr-code/otica-rissas)
+
+## Foco atual
+
+Continuar evoluindo em desenvolvimento web, aprofundar meus conhecimentos em JavaScript, Firebase e APIs REST e transformar projetos de estudo em soluções úteis para pessoas e pequenos negócios.
+
+## Contato
+
+- **GitHub:** [github.com/adalbertojr-code](https://github.com/adalbertojr-code)
+- **LinkedIn:** [linkedin.com/in/adalberto-jr-dev](https://www.linkedin.com/in/adalberto-jr-dev/)
+- **E-mail:** [costa.adalbertojr@gmail.com](mailto:costa.adalbertojr@gmail.com)
