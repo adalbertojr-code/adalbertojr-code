@@ -6,7 +6,7 @@ Sou desenvolvedor em transição para a área de tecnologia, com foco em desenvo
 
 ## Tecnologias e conhecimentos
 
-- **JavaScript**
+- **JavaScript**, certificado JavaScript pt. VI — A Ascensão do Async/Await do DevClub concluído em dezembro de 2026
 - **Node.js**, com certificado do DevClub concluído em dezembro de 2026
 - **HTML**
 - **CSS**
