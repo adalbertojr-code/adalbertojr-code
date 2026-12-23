@@ -9,7 +9,7 @@ Sou desenvolvedor em transição para a área de tecnologia, com foco em desenvo
 - **JavaScript**, certificado JavaScript pt. VI — A Ascensão do Async/Await do DevClub concluído em dezembro de 2026
 - **Node.js**, com certificado do DevClub concluído em dezembro de 2026
 - **HTML**
-- **CSS**
+- **CSS**, certificado CSS — Display GRID do DevClub concluído em dezembro de 2026
 - **Firebase**, incluindo Authentication e Realtime Database
 - **Consumo de APIs REST**
 - **Git e GitHub**, incluindo publicação com GitHub Pages
