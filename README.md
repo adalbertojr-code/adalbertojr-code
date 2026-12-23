@@ -7,6 +7,7 @@ Sou desenvolvedor em transição para a área de tecnologia, com foco em desenvo
 ## Tecnologias e conhecimentos
 
 - **JavaScript**
+- **Node.js**, com certificado do DevClub concluído em dezembro de 2026
 - **HTML**
 - **CSS**
 - **Firebase**, incluindo Authentication e Realtime Database
