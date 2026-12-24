@@ -23,6 +23,7 @@ Sou AI Engineer em especialização, com foco em agentes de IA e automação. Co
 Site institucional para empresa de limpeza e portaria em Bombinhas/SC, publicado em domínio próprio.
 
 - **Demonstração:** [agilizalimpeza.com.br](https://agilizalimpeza.com.br)
+- **Código:** [github.com/adalbertojr-code/agiliza-servicos-limpeza](https://github.com/adalbertojr-code/agiliza-servicos-limpeza)
 
 ### Conversor de Moedas
 
