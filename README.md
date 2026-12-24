@@ -1,6 +1,6 @@
 # Olá, eu sou Adalberto Júnior 👋
 
-Sou desenvolvedor web, com projetos reais publicados e cliente atendido. Construo soluções práticas com JavaScript e Node.js para resolver problemas reais de pessoas e pequenos negócios, e evoluo estudando e construindo todos os dias.
+Sou AI Engineer em especialização, com foco em agentes de IA e automação. Construo soluções práticas com JavaScript, Node.js e APIs REST para resolver problemas reais de pessoas e pequenos negócios, com projetos reais publicados e cliente atendido. MBA em Inteligência Artificial em andamento.
 
 📍 Bombinhas, Santa Catarina, Brasil
 
