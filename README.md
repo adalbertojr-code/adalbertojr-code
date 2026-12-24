@@ -1,6 +1,6 @@
 # Olá, eu sou Adalberto Júnior 👋
 
-Sou desenvolvedor em transição para a área de tecnologia, com foco em desenvolvimento web. Construo projetos práticos para aplicar o que estudo, resolver problemas reais e evoluir como profissional.
+Sou desenvolvedor web, com projetos reais publicados e cliente atendido. Construo soluções práticas com JavaScript e Node.js para resolver problemas reais de pessoas e pequenos negócios, e evoluo estudando e construindo todos os dias.
 
 📍 Bombinhas, Santa Catarina, Brasil
 
