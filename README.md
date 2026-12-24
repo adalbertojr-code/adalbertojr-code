@@ -54,7 +54,7 @@ Catálogo comercial com busca de produtos, carrinho e finalização do pedido pe
 
 ## Foco atual
 
-Continuar evoluindo em desenvolvimento web, aprofundar meus conhecimentos em JavaScript, Node.js, Firebase e APIs REST e transformar projetos de estudo em soluções úteis para pessoas e pequenos negócios.
+Aprofundar minha especialização como AI Engineer, construindo agentes de IA e automações com JavaScript, Node.js, APIs REST e LLMs, e transformar projetos de estudo em soluções úteis para pessoas e pequenos negócios.
 
 ## Contato
 
