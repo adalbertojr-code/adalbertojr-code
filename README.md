@@ -16,6 +16,12 @@ Sou desenvolvedor em transição para a área de tecnologia, com foco em desenvo
 
 ## Projetos em destaque
 
+### Agiliza Serviços & Limpeza
+
+Site institucional para empresa de limpeza e portaria em Bombinhas/SC, publicado em domínio próprio.
+
+- **Demonstração:** [agilizalimpeza.com.br](https://agilizalimpeza.com.br)
+
 ### Conversor de Moedas
 
 Conversor de moedas e criptomoedas com cotações ao vivo, gráfico de histórico e alertas de preço, desenvolvido com HTML, CSS e JavaScript.
@@ -46,7 +52,7 @@ Catálogo comercial com busca de produtos, carrinho e finalização do pedido pe
 
 ## Foco atual
 
-Continuar evoluindo em desenvolvimento web, aprofundar meus conhecimentos em JavaScript, Firebase e APIs REST e transformar projetos de estudo em soluções úteis para pessoas e pequenos negócios.
+Continuar evoluindo em desenvolvimento web, aprofundar meus conhecimentos em JavaScript, Node.js, Firebase e APIs REST e transformar projetos de estudo em soluções úteis para pessoas e pequenos negócios.
 
 ## Contato
 
