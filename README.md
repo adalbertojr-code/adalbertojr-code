@@ -1,6 +1,6 @@
 # Olá, eu sou Adalberto Júnior 👋
 
-Sou AI Engineer em especialização, com foco em agentes de IA e automação. Construo soluções práticas com JavaScript, Node.js e APIs REST para resolver problemas reais de pessoas e pequenos negócios, com projetos reais publicados e cliente atendido. Formação Full Stack DevClub em conclusão, MBA em Inteligência Artificial e Tecnólogo em Ciências do Futuro em andamento.
+Sou AI Engineer em especialização, com foco em agentes de IA e automação. Construo soluções práticas com JavaScript, Node.js e APIs REST para resolver problemas reais de pessoas e empresas, com projetos reais publicados e cliente atendido. Formação Full Stack DevClub em conclusão, MBA em Inteligência Artificial e Tecnólogo em Ciências do Futuro em andamento.
 
 📍 Bombinhas, Santa Catarina, Brasil
 
@@ -55,7 +55,7 @@ Catálogo comercial com busca de produtos, carrinho e finalização do pedido pe
 
 ## Foco atual
 
-Aprofundar minha especialização como AI Engineer, construindo agentes de IA e automações com JavaScript, Node.js, APIs REST e LLMs, e transformar projetos de estudo em soluções úteis para pessoas e pequenos negócios.
+Aprofundar minha especialização como AI Engineer, construindo agentes de IA e automações com JavaScript, Node.js, APIs REST e LLMs, e transformar projetos de estudo em soluções úteis para pessoas e empresas.
 
 ## Contato
 
