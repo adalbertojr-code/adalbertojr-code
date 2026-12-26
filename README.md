@@ -20,6 +20,13 @@ Sou AI Engineer em especialização, com foco em agentes de IA e automação. Co
 
 ## Projetos em destaque
 
+### PriorizAI
+
+Protótipo low-code de priorização automática de atividades, feito no Gemini Canvas. Pontua cada atividade por prazo, impacto no cliente e esforço, com nota de corte de 110, nota máxima de 170, auditoria da decisão, regras ajustáveis e simulação de cenários.
+
+- **Demonstração:** [protótipo no Gemini Canvas](https://gemini.google.com/share/8a08c84f6620?skid=58c28826-9e0d-4d31-9a77-e06593efeb2d)
+- **Código e documentação:** [github.com/adalbertojr-code/priorizai](https://github.com/adalbertojr-code/priorizai)
+
 ### Agiliza Serviços e Limpeza
 
 Site institucional para empresa de limpeza e portaria em Bombinhas, SC, publicado em domínio próprio.
