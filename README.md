@@ -8,38 +8,47 @@ Sou AI Engineer em especialização, com foco em agentes de IA e automação. Co
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" height="32"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" height="32"> <img src="https://cdn.simpleicons.org/express/9758A6" alt="Express" height="32"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" height="32"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" height="32"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" height="32"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" alt="Firebase" height="32"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="32"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" height="32"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" height="32">
 
-- **JavaScript**, certificado JavaScript pt. VI — A Ascensão do Async/Await do DevClub concluído em dezembro de 2026
-- **Node.js**, com certificado do DevClub concluído em dezembro de 2026
+- **JavaScript**, certificado JavaScript pt. VI: A Ascensão do Async/Await do DevClub concluído em dezembro de 2026
+- **Node.js e Express**, com certificado Node.js do DevClub concluído em dezembro de 2026
+- **React e Vite**
 - **HTML**
-- **CSS**, certificado CSS — Display GRID do DevClub concluído em dezembro de 2026
+- **CSS**, certificado CSS: Display GRID do DevClub concluído em dezembro de 2026
+- **PostgreSQL e MongoDB**
 - **Firebase**, incluindo Authentication e Realtime Database
 - **Consumo de APIs REST**
 - **Git e GitHub**, incluindo publicação com GitHub Pages
 
 ## Projetos em destaque
 
-### Agiliza Serviços & Limpeza
+### Agiliza Serviços e Limpeza
 
-Site institucional para empresa de limpeza e portaria em Bombinhas/SC, publicado em domínio próprio.
+Site institucional para empresa de limpeza e portaria em Bombinhas, SC, publicado em domínio próprio.
 
 - **Demonstração:** [agilizalimpeza.com.br](https://agilizalimpeza.com.br)
 - **Código:** [github.com/adalbertojr-code/agiliza-servicos-limpeza](https://github.com/adalbertojr-code/agiliza-servicos-limpeza)
 
+### DevBurger
+
+Aplicação Full Stack de hamburgueria com cardápio, carrinho, checkout com Stripe e área administrativa. Interface em React e Vite, API em Node.js e Express com PostgreSQL, MongoDB e login JWT.
+
+- **Interface:** [github.com/adalbertojr-code/devburger-interface](https://github.com/adalbertojr-code/devburger-interface)
+- **API:** [github.com/adalbertojr-code/devburger-api](https://github.com/adalbertojr-code/devburger-api)
+
 ### Conversor de Moedas
 
-Conversor de moedas e criptomoedas com cotações ao vivo, gráfico de histórico e alertas de preço, desenvolvido com HTML, CSS e JavaScript.
+Conversor de moedas e criptomoedas com cotações ao vivo, gráfico de histórico e alertas de preço, desenvolvido com HTML, CSS e JavaScript puro.
 
 - **Demonstração:** [adalbertojr-code.github.io/conversor-de-moedas](https://adalbertojr-code.github.io/conversor-de-moedas/)
 - **Código:** [github.com/adalbertojr-code/conversor-de-moedas](https://github.com/adalbertojr-code/conversor-de-moedas)
 
-### Casamento Kenji & Duda
+### Casamento Kenji e Duda
 
 Site de casamento com confirmação de presença, lista de presentes e integração com Firebase, publicado em domínio próprio.
 
 - **Demonstração:** [kenjieduda.com.br](https://kenjieduda.com.br)
 - **Código:** [github.com/adalbertojr-code/casamento-kenji-duda](https://github.com/adalbertojr-code/casamento-kenji-duda)
 
-### Forno & Brasa
+### Forno e Brasa
 
 Site de pizzaria e hamburgueria com cardápio digital e pedidos pelo WhatsApp.
 
@@ -53,12 +62,7 @@ Catálogo comercial com busca de produtos, carrinho e finalização do pedido pe
 - **Demonstração:** [adalbertojr-code.github.io/otica-rissas](https://adalbertojr-code.github.io/otica-rissas/)
 - **Código:** [github.com/adalbertojr-code/otica-rissas](https://github.com/adalbertojr-code/otica-rissas)
 
-## Foco atual
-
-Aprofundar minha especialização como AI Engineer, construindo agentes de IA e automações com JavaScript, Node.js, APIs REST e LLMs, e transformar projetos de estudo em soluções úteis para pessoas e empresas.
-
 ## Contato
 
+- **LinkedIn:** [linkedin.com/in/adalberto-junior-9a3a2b3c4](https://www.linkedin.com/in/adalberto-junior-9a3a2b3c4)
 - **GitHub:** [github.com/adalbertojr-code](https://github.com/adalbertojr-code)
-- **LinkedIn:** [linkedin.com/in/adalberto-jr-dev](https://www.linkedin.com/in/adalberto-jr-dev/)
-- **E-mail:** [costa.adalbertojr@gmail.com](mailto:costa.adalbertojr@gmail.com)
