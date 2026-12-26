@@ -64,5 +64,5 @@ Catálogo comercial com busca de produtos, carrinho e finalização do pedido pe
 
 ## Contato
 
-- **LinkedIn:** [linkedin.com/in/adalberto-junior-9a3a2b3c4](https://www.linkedin.com/in/adalberto-junior-9a3a2b3c4)
+- **LinkedIn:** [linkedin.com/in/adalberto-jr-dev](https://www.linkedin.com/in/adalberto-jr-dev/)
 - **GitHub:** [github.com/adalbertojr-code](https://github.com/adalbertojr-code)
