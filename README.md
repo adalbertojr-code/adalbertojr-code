@@ -1,6 +1,6 @@
 # Olá, eu sou Adalberto Júnior 👋
 
-Sou AI Engineer em especialização, com foco em agentes de IA e automação. Construo soluções práticas com JavaScript, Node.js e APIs REST para resolver problemas reais de pessoas e empresas, com projetos reais publicados e cliente atendido. Formação Full Stack DevClub em conclusão, MBA em Inteligência Artificial e Tecnólogo em Ciências do Futuro em andamento.
+Sou AI Engineer em especialização, com foco em agentes de IA e automação. Construo soluções práticas com JavaScript, Node.js e APIs REST para resolver problemas reais de pessoas e empresas, com projetos reais publicados e cliente atendido. Formação Full Stack DevClub concluída em dez/2026, certificado MEC em emissão, MBA em Inteligência Artificial e Tecnólogo em Ciências do Futuro em andamento.
 
 📍 Bombinhas, Santa Catarina, Brasil
 
@@ -68,6 +68,8 @@ Catálogo comercial com busca de produtos, carrinho e finalização do pedido pe
 
 - **Demonstração:** [adalbertojr-code.github.io/otica-rissas](https://adalbertojr-code.github.io/otica-rissas/)
 - **Código:** [github.com/adalbertojr-code/otica-rissas](https://github.com/adalbertojr-code/otica-rissas)
+
+**DevBills API:** TypeScript com Fastify, Prisma e PostgreSQL. [github.com/adalbertojr-code/devbills-api](https://github.com/adalbertojr-code/devbills-api)
 
 ## Contato
 
