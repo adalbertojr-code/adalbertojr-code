@@ -10,6 +10,9 @@ Sou AI Engineer em especialização, com foco em agentes de IA e automação. Co
 
 - **JavaScript**, certificado JavaScript pt. VI: A Ascensão do Async/Await do DevClub concluído em dezembro de 2026
 - **Node.js e Express**, com certificado Node.js do DevClub concluído em dezembro de 2026
+-  **TypeScript**, em estudo, com projeto publicado (DevBills API)
+-   **Fastify**
+-   **Prisma**
 - **React e Vite**
 - **HTML**
 - **CSS**, certificado CSS: Display GRID do DevClub concluído em dezembro de 2026
@@ -41,6 +44,9 @@ Aplicação Full Stack de hamburgueria com cardápio, carrinho, checkout com Str
 - **Interface:** [github.com/adalbertojr-code/devburger-interface](https://github.com/adalbertojr-code/devburger-interface)
 - **API:** [github.com/adalbertojr-code/devburger-api](https://github.com/adalbertojr-code/devburger-api)
 
+### DevBills API
+API de controle financeiro pessoal em TypeScript com Fastify, Prisma e PostgreSQL, com categorias, transações, resumo mensal e resumo por categoria. [Código](https://github.com/adalbertojr-code/devbills-api)
+
 ### Conversor de Moedas
 
 Conversor de moedas e criptomoedas com cotações ao vivo, gráfico de histórico e alertas de preço, desenvolvido com HTML, CSS e JavaScript puro.
@@ -69,9 +75,9 @@ Catálogo comercial com busca de produtos, carrinho e finalização do pedido pe
 - **Demonstração:** [adalbertojr-code.github.io/otica-rissas](https://adalbertojr-code.github.io/otica-rissas/)
 - **Código:** [github.com/adalbertojr-code/otica-rissas](https://github.com/adalbertojr-code/otica-rissas)
 
-**DevBills API:** TypeScript com Fastify, Prisma e PostgreSQL. [github.com/adalbertojr-code/devbills-api](https://github.com/adalbertojr-code/devbills-api)
-
 ## Contato
 
 - **LinkedIn:** [linkedin.com/in/adalberto-jr-dev](https://www.linkedin.com/in/adalberto-jr-dev/)
 - **GitHub:** [github.com/adalbertojr-code](https://github.com/adalbertojr-code)
+
+ - **E-mail:** [costa.adalbertojr@gmail.com](mailto:costa.adalbertojr@gmail.com)
